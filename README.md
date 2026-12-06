@@ -14,7 +14,7 @@ My interests include designing scalable .NET applications, improving CI/CD workf
 - C#, .NET, ASP.NET Core
 - RESTful APIs
 - Entity Framework Core
-- Oracle Database
+- PostgreSQL, Oracle
 
 **DevOps & Infrastructure**
 - Docker & Docker Compose
@@ -27,17 +27,29 @@ My interests include designing scalable .NET applications, improving CI/CD workf
 **Architecture & Engineering**
 - Clean Architecture
 - Domain-Driven Design (DDD)
+- CQRS
 - SOLID Principles
-- Microservices
 - Automated Testing
 
 ---
 
-### 🚀 Featured Work
+### 🚀 Featured Projects
 
-- **[Argo CD](https://github.com/PouyaBasiri/argo-cd)** — Exploring and working on open-source contributions to a Kubernetes-native GitOps platform.
-- **OraclePoolLab** — Reproducible experiments exploring Oracle database connection pooling with .NET and ODP.NET.
-- **ERMS** — An ongoing enterprise application architecture project focused on modern .NET engineering practices.
+- **[ERMS](https://github.com/PouyaBasiri/ERMS)** — An evolving .NET 10 enterprise application starter exploring clean architecture, CQRS-style use cases, domain modeling, and PostgreSQL persistence.
+
+- **[OraclePoolLab](https://github.com/PouyaBasiri/OracleLab)** — A .NET lab with reproducible experiments for Oracle connection pooling, ODP.NET behavior, pool exhaustion, and session diagnostics.
+
+- **[SurinRayan](https://github.com/PouyaBasiri/SurinRayan)** — An admin dashboard and contact management system built with a modern full-stack toolchain.
+
+- **[Retrieval Study](https://github.com/PouyaBasiri/retrieval_study)** — A research repository for exploring retrieval concepts and experiments.
+
+---
+
+### 🌍 Open Source Contributions
+
+- **[SalamLang — PR #3508](https://github.com/SalamLang/Salam/pull/3508)** — Merged CI workflow improvement: introduced a safer two-workflow pattern for PR labeling, separating pull request handling from the privileged label application workflow.
+
+---
 
 ### ✍️ Technical Writing
 
